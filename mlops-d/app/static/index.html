@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">Building Assistant</div>
+
+            <button id="new-chat" class="new-chat">
+                + Новый диалог
+            </button>
+
+            <div class="section-title">История диалогов</div>
+            <div id="conversation-list" class="conversation-list">
+                <div class="muted">Войдите, чтобы загрузить диалоги</div>
+            </div>
+
+            <div class="user-panel">
+                <input
+                    id="token"
+                    type="password"
+                    placeholder="Bearer token"
+                    autocomplete="off"
+                >
+                <button id="login">Подключиться</button>
+                <div id="connection-status" class="status">
+                    Не подключено
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat">
+            <header class="chat-header">
+                <div>
+                    <h1 id="chat-title">Building Assistant</h1>
+                    <div class="muted">AI-помощник по строительным сервисам</div>
+                </div>
+            </header>
+
+            <section id="messages" class="messages">
+                <div class="welcome">
+                    <h2>Здравствуйте!</h2>
+                    <p>Я помогу разобраться с вопросами по строительным сервисам.</p>
+                    <p>Подключитесь с помощью Bearer Token, чтобы начать работу.</p>
+                </div>
+            </section>
+
+            <form id="message-form" class="message-form">
+                <textarea
+                    id="message-input"
+                    placeholder="Введите сообщение..."
+                    rows="2"
+                    disabled
+                ></textarea>
+                <button id="send-button" type="submit" disabled>
+                    Отправить
+                </button>
+            </form>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
